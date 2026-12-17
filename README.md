@@ -3,6 +3,8 @@
 **£40,000 in UK and European shares, 2 March – 2 June 2026**
 King's Investment Fund competition, King's College London (2026) · Shlok Rohamare · Excel
 
+**[Read the team's full report (PDF, 58 pages)](CashCraft_Report_KIF_2026.pdf)**
+
 An Excel model that tracks a buy-and-hold portfolio of eight UK and European shares against the FTSE 100 and measures its risk-adjusted performance: Sharpe ratio, Treynor ratio, Jensen's alpha, information ratio, M² and T². The portfolio was our team's (CashCraft) entry in the King's Investment Fund competition, where it placed 10th of 47 teams.
 
 ![Portfolio value against the FTSE 100](images/portfolio_vs_ftse.png)
@@ -81,7 +83,7 @@ Version 3 takes the daily return from the change in the portfolio's total value 
 | M² | 19.2% | 14.4% |
 | T² | 19.8% | 13.7% |
 
-The conclusion doesn't change: the portfolio beat the FTSE 100 on every risk-adjusted measure. The README sheet's trading-day count was also corrected from 57 to 63.
+The conclusion doesn't change: the portfolio beat the FTSE 100 on every risk-adjusted measure. The team's report was written with v2, so it quotes the v2 figures. The README sheet's trading-day count was also corrected from 57 to 63.
 
 The correction was made in December 2026, after the competition, with help from an AI assistant (Claude). Every v3 figure was checked by recalculating it independently in Python.
 
@@ -93,9 +95,10 @@ The correction was made in December 2026, after the competition, with help from 
 
 ## Data
 
-Daily closing prices for the eight shares and the FTSE 100, and the daily EUR/GBP rate, from 2 March to 2 June 2026 (sheet `02_Prices_GBP`). The risk-free rate is the UK 3-month Treasury bill yield, 3.84% a year.
+Daily closing prices for the eight shares and the FTSE 100 from Yahoo Finance, and the daily EUR/GBP rate, from 2 March to 2 June 2026 (sheet `02_Prices_GBP`). The risk-free rate is the UK 3-month Treasury bill yield from the Bank of England, 3.84% a year.
 
 ## Files
 
 - `Portfolio_Master_v3.xlsx`: the workbook. GitHub can't preview Excel files, so download it to open it.
+- `CashCraft_Report_KIF_2026.pdf`: the team's 58-page report, covering strategy, stock selection, performance, risk (VaR, drawdown, Monte Carlo), ESG and lessons learned. It uses the v2 figures.
 - `images/`: the chart and the sheet screenshots above.
